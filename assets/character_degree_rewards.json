@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "enabled": true,
+  "characters": [
+    {
+      "character_id": 119989,
+      "degree_ids": [
+        9910001,
+        9910002
+      ]
+    },
+    {
+      "character_id": 119996,
+      "degree_ids": [
+        9910003,
+        9910004
+      ]
+    },
+    {
+      "character_id": 119997,
+      "degree_ids": [
+        9910005,
+        9910006
+      ]
+    },
+    {
+      "character_id": 129952,
+      "degree_ids": [
+        9910007,
+        9910008
+      ]
+    },
+    {
+      "character_id": 129992,
+      "degree_ids": [
+        9910009,
+        9910010
+      ]
+    },
+    {
+      "character_id": 129997,
+      "degree_ids": [
+        9910011,
+        9910012
+      ]
+    },
+    {
+      "character_id": 129999,
+      "degree_ids": [
+        9910013,
+        9910014
+      ]
+    },
+    {
+      "character_id": 139995,
+      "degree_ids": [
+        9910015,
+        9910016
+      ]
+    },
+    {
+      "character_id": 139997,
+      "degree_ids": [
+        9910017,
+        9910018
+      ]
+    },
+    {
+      "character_id": 139998,
+      "degree_ids": [
+        9910019,
+        9910020
+      ]
+    },
+    {
+      "character_id": 139999,
+      "degree_ids": [
+        9910021,
+        9910022
+      ]
+    },
+    {
+      "character_id": 149988,
+      "degree_ids": [
+        9910023,
+        9910024
+      ]
+    },
+    {
+      "character_id": 149989,
+      "degree_ids": [
+        9910025,
+        9910026
+      ]
+    },
+    {
+      "character_id": 149990,
+      "degree_ids": [
+        9910027,
+        9910028
+      ]
+    },
+    {
+      "character_id": 149995,
+      "degree_ids": [
+        9910029,
+        9910030
+      ]
+    },
+    {
+      "character_id": 149996,
+      "degree_ids": [
+        9910031,
+        9910032
+      ]
+    },
+    {
+      "character_id": 149997,
+      "degree_ids": [
+        9910033,
+        9910034
+      ]
+    },
+    {
+      "character_id": 149999,
+      "degree_ids": [
+        9910035,
+        9910036
+      ]
+    },
+    {
+      "character_id": 169989,
+      "degree_ids": [
+        9910037,
+        9910038
+      ]
+    },
+    {
+      "character_id": 169996,
+      "degree_ids": [
+        9910039,
+        9910040
+      ]
+    },
+    {
+      "character_id": 169997,
+      "degree_ids": [
+        9910041,
+        9910042
+      ]
+    },
+    {
+      "character_id": 169998,
+      "degree_ids": [
+        9910043,
+        9910044
+      ]
+    },
+    {
+      "character_id": 169999,
+      "degree_ids": [
+        9910045,
+        9910046
+      ]
+    },
+    {
+      "character_id": 179999,
+      "degree_ids": [
+        9910047,
+        9910048
+      ]
+    },
+    {
+      "character_id": 139994,
+      "degree_ids": [
+        9910049,
+        9910050
+      ]
+    },
+    {
+      "character_id": 139993,
+      "degree_ids": [
+        9910051,
+        9910052
+      ]
+    },
+    {
+      "character_id": 159998,
+      "degree_ids": [
+        9910053,
+        9910054
+      ]
+    },
+    {
+      "character_id": 159997,
+      "degree_ids": [
+        9910055,
+        9910056
+      ]
+    },
+    {
+      "character_id": 159996,
+      "degree_ids": [
+        9910057,
+        9910058
+      ]
+    },
+    {
+      "character_id": 169992,
+      "degree_ids": [
+        9910059,
+        9910060
+      ]
+    },
+    {
+      "character_id": 129991,
+      "degree_ids": [
+        9910061,
+        9910062
+      ]
+    },
+    {
+      "character_id": 119992,
+      "degree_ids": [
+        9910063,
+        9910064
+      ]
+    },
+    {
+      "character_id": 119991,
+      "degree_ids": [
+        9910065,
+        9910066
+      ]
+    },
+    {
+      "character_id": 119990,
+      "degree_ids": [
+        9910067,
+        9910068
+      ]
+    },
+    {
+      "character_id": 139992,
+      "degree_ids": [
+        9910069,
+        9910070
+      ]
+    },
+    {
+      "character_id": 139991,
+      "degree_ids": [
+        9910071,
+        9910072
+      ]
+    },
+    {
+      "character_id": 139990,
+      "degree_ids": [
+        9910073,
+        9910074,
+        9910087,
+        9910088,
+        9910089
+      ]
+    },
+    {
+      "character_id": 149987,
+      "degree_ids": [
+        9910075,
+        9910076
+      ]
+    },
+    {
+      "character_id": 149986,
+      "degree_ids": [
+        9910077,
+        9910078
+      ]
+    },
+    {
+      "character_id": 159995,
+      "degree_ids": [
+        9910079,
+        9910080
+      ]
+    },
+    {
+      "character_id": 159994,
+      "degree_ids": [
+        9910081,
+        9910082
+      ]
+    },
+    {
+      "character_id": 169991,
+      "degree_ids": [
+        9910083,
+        9910084
+      ]
+    },
+    {
+      "character_id": 169988,
+      "degree_ids": [
+        9910085,
+        9910086
+      ]
+    },
+    {
+      "character_id": 169978,
+      "degree_ids": [
+        9910090,
+        9910091
+      ]
+    }
+  ]
+}
