@@ -1,0 +1,3 @@
+[submodule "mod-tools"]
+	path = mod-tools
+	url = https://github.com/HULI-Delirium/startpoint-cn-mod-tools.git
