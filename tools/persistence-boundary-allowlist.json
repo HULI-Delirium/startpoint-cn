@@ -1,0 +1,307 @@
+{
+  "description": "基础设施保留文件例外；特殊操作只核对具名函数中的事务数量、连接对象及执行方式，不锁定函数正文。新增或扩大例外须单独审查。",
+  "transaction": [
+    {
+      "path": "src/lib/persistence-coordinator.ts",
+      "reason": "持久化协调器本身"
+    },
+    {
+      "path": "src/lib/sqlite-*",
+      "reason": "SQLite 写入/检查点基础设施"
+    },
+    {
+      "path": "src/lib/storage-layout.ts",
+      "reason": "存储布局迁移"
+    },
+    {
+      "path": "src/data/db.ts",
+      "reason": "数据库连接与初始化"
+    },
+    {
+      "path": "src/data/schema.ts",
+      "reason": "表结构迁移"
+    },
+    {
+      "path": "src/data/initializers/**",
+      "reason": "初始化与数据迁移"
+    },
+    {
+      "path": "src/data/updaters/**",
+      "reason": "数据迁移"
+    },
+    {
+      "path": "src/data/snapshots/**",
+      "reason": "存档快照恢复"
+    },
+    {
+      "path": "src/data/readers/load-snapshot.ts",
+      "reason": "存档快照读取"
+    },
+    {
+      "path": "src/workers/**",
+      "reason": "worker 本地数据库"
+    }
+  ],
+  "reviewedOperations": [
+    {
+      "path": "src/lib/content-history-bootstrap.ts",
+      "reason": "受保护的显式离线数据库历史准备、核查与身份重绑定；四处本地事务不使用全局连接",
+      "operations": [
+        {
+          "name": "runReviewedHistoryBatchOfflineSync",
+          "receiver": "store.db",
+          "mode": "immediate",
+          "transactions": 1,
+          "requiredCalls": [
+            "assertTimeCutoverOfflineDatabaseSync"
+          ]
+        },
+        {
+          "name": "completeExistingHistoryReviewsOfflineSync",
+          "receiver": "store.db",
+          "mode": "immediate",
+          "transactions": 1,
+          "requiredCalls": [
+            "assertHistoryOfflineDatabaseSync"
+          ]
+        },
+        {
+          "name": "rebindReviewedContentIdentitiesOfflineSync",
+          "receiver": "store.db",
+          "mode": "immediate",
+          "transactions": 1,
+          "requiredCalls": [
+            "assertHistoryOfflineDatabaseSync"
+          ]
+        },
+        {
+          "name": "prepareReviewedHistoryOfflineSync",
+          "receiver": "store.db",
+          "mode": "immediate",
+          "transactions": 1,
+          "requiredCalls": [
+            "assertHistoryOfflineDatabaseSync"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/lib/content-operations-bootstrap.ts",
+      "reason": "受保护的显式离线数据库初始化与 July 升级；两处一次性迁移事务",
+      "operations": [
+        {
+          "name": "upgradeJulyContentPlanOfflineSync",
+          "receiver": "store.db",
+          "mode": "immediate",
+          "transactions": 1,
+          "requiredCalls": [
+            "assertTimeCutoverOfflineDatabaseSync"
+          ]
+        },
+        {
+          "name": "applyJulyContentPlanOfflineSync",
+          "receiver": "store.db",
+          "mode": "immediate",
+          "transactions": 1,
+          "requiredCalls": [
+            "assertTimeCutoverOfflineDatabaseSync",
+            "assertDeploymentMaintenanceContextSync"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/lib/server-clock-state.ts",
+      "reason": "保留原offline路径保护，新维护context调用同一完整激活/回退引擎；三处事务分别核查",
+      "operations": [
+        {
+          "name": "activateRealServerClockOfflineSync",
+          "receiver": "db",
+          "mode": "immediate",
+          "transactions": 1,
+          "requiredCalls": [
+            "assertTimeCutoverOfflineDatabaseSync"
+          ]
+        },
+        {
+          "name": "activateRealServerClockInTransactionSync",
+          "receiver": "db",
+          "mode": "immediate",
+          "transactions": 1,
+          "internal": true,
+          "requiredCalls": [
+            "assertNoTemporaryStateShadow"
+          ]
+        },
+        {
+          "name": "rollbackRealServerClockInTransactionSync",
+          "receiver": "db",
+          "mode": "immediate",
+          "transactions": 1,
+          "internal": true,
+          "requiredCalls": [
+            "assertNoTemporaryStateShadow"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/lib/time-cutover-rehearsal.ts",
+      "reason": "原显式offline保护不变；仅抽出只读事务内planner供维护复用；preview/apply/rollback完整函数绑定",
+      "operations": [
+        {
+          "name": "planTimeCutoverRehearsalSync",
+          "receiver": "db",
+          "mode": "deferred",
+          "transactions": 1,
+          "requiredCalls": [
+            "assertTimeCutoverOfflineDatabaseSync"
+          ]
+        },
+        {
+          "name": "applyTimeCutoverRehearsalSync",
+          "receiver": "db",
+          "mode": "immediate",
+          "transactions": 1,
+          "requiredCalls": [
+            "assertTimeCutoverOfflineDatabaseSync"
+          ]
+        },
+        {
+          "name": "rollbackTimeCutoverRehearsalSync",
+          "receiver": "db",
+          "mode": "immediate",
+          "transactions": 1,
+          "requiredCalls": [
+            "assertTimeCutoverOfflineDatabaseSync"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/lib/content-operations-store.ts",
+      "reason": "四处一致读取快照及三处实例原子更新；线上写入口已有异步 admin 协调器，离线入口由受保护迁移持有事务",
+      "operations": [
+        {
+          "name": "managementSnapshot",
+          "receiver": "this.db",
+          "mode": "deferred",
+          "transactions": 1,
+          "reentrant": true
+        },
+        {
+          "name": "list",
+          "receiver": "this.db",
+          "mode": "deferred",
+          "transactions": 1,
+          "reentrant": true
+        },
+        {
+          "name": "snapshot",
+          "receiver": "this.db",
+          "mode": "deferred",
+          "transactions": 1,
+          "reentrant": true
+        },
+        {
+          "name": "audit",
+          "receiver": "this.db",
+          "mode": "deferred",
+          "transactions": 1,
+          "reentrant": true
+        },
+        {
+          "name": "setPublished",
+          "receiver": "this.db",
+          "mode": "immediate",
+          "transactions": 1,
+          "reentrant": true
+        },
+        {
+          "name": "setDeadline",
+          "receiver": "this.db",
+          "mode": "immediate",
+          "transactions": 1,
+          "reentrant": true
+        },
+        {
+          "name": "update",
+          "receiver": "this.db",
+          "mode": "immediate",
+          "transactions": 1,
+          "reentrant": true
+        }
+      ]
+    },
+    {
+      "path": "src/lib/content-client-reload.ts",
+      "reason": "重登 epoch、审计与已接受战斗的实例原子更新；线上入口已有异步 admin 协调器",
+      "operations": [
+        {
+          "name": "request",
+          "receiver": "this.db",
+          "mode": "immediate",
+          "transactions": 1,
+          "reentrant": true
+        }
+      ]
+    },
+    {
+      "path": "src/lib/town-theme-store.ts",
+      "reason": "主城设置的实例更新保存点；线上入口已有异步 admin 协调器",
+      "operations": [
+        {
+          "name": "update",
+          "receiver": "this.db",
+          "mode": "immediate",
+          "transactions": 1
+        }
+      ]
+    },
+    {
+      "path": "src/routes/web_api/content.ts",
+      "reason": "关联活动与箱池的发布、截止组合保存点；唯一线上入口在异步 admin 协调器内，异常整体回滚",
+      "operations": [
+        {
+          "name": "setDailyPublication",
+          "receiver": "store.db",
+          "mode": "immediate",
+          "transactions": 1
+        },
+        {
+          "name": "setDailyDeadline",
+          "receiver": "store.db",
+          "mode": "immediate",
+          "transactions": 1
+        }
+      ]
+    },
+    {
+      "path": "src/routes/web_api/town-theme.ts",
+      "reason": "注入的 deps.transaction 是返回 Promise 的 runPersistenceTransaction 包装，非 SQLite 直接事务",
+      "operations": [
+        {
+          "name": "createTownThemeRoutes",
+          "receiver": "deps",
+          "mode": "async",
+          "transactions": 1
+        }
+      ]
+    },
+    {
+      "path": "src/lib/deployment-maintenance-guard.ts",
+      "reason": "显式停服维护的唯一EXCLUSIVE外层事务；精确路径、独立SQLite备份SHA与全状态指纹、opaque context；不是整文件放行",
+      "operations": [
+        {
+          "name": "withDeploymentMaintenanceTransactionSync",
+          "receiver": "db",
+          "mode": "exclusive",
+          "transactions": 1,
+          "requiredCalls": [
+            "assertDeploymentMaintenanceContextSync"
+          ]
+        }
+      ]
+    }
+  ]
+}
