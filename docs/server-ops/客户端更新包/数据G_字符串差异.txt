@@ -1,0 +1,204 @@
+unique printable strings old 109704 new 110891 added 1318 removed 131
+added by class: [('other', 1191), ('path', 54), ('url', 46), ('dotted', 27)]
+removed by class: [('url', 120), ('path', 10), ('other', 1)]
+
+=== ADDED URLS (46)
+  http://0000000000000@124.222.203.221:80/sync_data
+  http://000000000@124.222.203.221:80/
+  http://00000000@124.222.203.221:80/
+  http://0000000@124.222.203.221:80/
+  http://000000@124.222.203.221:80/
+  http://000000@124.222.203.221:80/user/bind_cid
+  http://00000@124.222.203.221:80/
+  http://00000@124.222.203.221:80/login/
+  http://00000@124.222.203.221:80/pay/
+  http://0000@124.222.203.221:80/
+  http://0000@124.222.203.221:80/api/
+  http://0000@124.222.203.221:80/api/auth_login/check_qualify
+  http://0000@124.222.203.221:80/api/heartbeat!report.action
+  http://0000@124.222.203.221:80/api/sdk_log!addActivateLog.action
+  http://0000@124.222.203.221:80/api/sdk_log!addRegisterLog.action
+  http://0000@124.222.203.221:80/api/sdk_log!addScreenLog.action
+  http://000@124.222.203.221:80/
+  http://000@124.222.203.221:80/protocols/leiting/sensitive/part/%@-text_version.txt
+  http://000@124.222.203.221:80/protocols/leiting/sensitive/part/%@_version.txt
+  http://000@124.222.203.221:80/protocols/leiting/third/%@/annex.html
+  http://00@124.222.203.221:80/
+  http://00@124.222.203.221:80/crm/vip/is_vip
+  http://0@124.222.203.221:80/
+  http://0@124.222.203.221:80/captcha/
+  http://0@124.222.203.221:80/game_docking_new/savelog
+  http://124.222.203.221
+  http://124.222.203.221:80/
+  http://124.222.203.221:80/ip/getIpContry.do?ip=
+  http://@124.222.203.221:80
+  http://@124.222.203.221:80/
+  http://@124.222.203.221:80/SDKCaptcha/AliCaptcha.html
+  http://@124.222.203.221:80/account_destroy
+  http://@124.222.203.221:80/account_retrieve/id_card.do
+  http://@124.222.203.221:80/api/device/report
+  http://@124.222.203.221:80/api/event_log/push
+  http://@124.222.203.221:80/api/iplog/report
+  http://@124.222.203.221:80/api/micro/login/enter_info
+  http://@124.222.203.221:80/api/micro/micro_red/enter_position
+  http://@124.222.203.221:80/api/sdklog/report
+  http://@124.222.203.221:80/api/skan/query_detail
+  http://@124.222.203.221:80/area/config.json
+  http://@124.222.203.221:80/asa/adservices/api
+  http://@124.222.203.221:80/myip
+  http://@124.222.203.221:80/myip?project=gameCode
+  http://@124.222.203.221:80/sdk/
+  http://@127.0.0.1:1/cityjson?ie=utf-8
+
+=== REMOVED URLS (120)
+  https://account.leiting.com/
+  https://adsapi.leiting.com/api/event_log/push
+  https://adsapi.leiting.com/api/skan/query_detail
+  https://adsapi.leiting.com/asa/adservices/api
+  https://captcha.leiting.com/captcha/
+  https://cfgsdk.leiting.com/
+  https://helper.leiting.com/account_retrieve/id_card.do
+  https://helper.leiting.com/sdk/
+  https://hkwebproxyo.leiting.com/login/
+  https://hkwebproxyo.leiting.com/pay/
+  https://leitsdkshushu.leiting.com:19083/sync_data
+  https://login.leiting.com/
+  https://login.leiting.com/ip/getIpContry.do?ip=
+  https://login5th.leiting.com/
+  https://loginaobi.leiting.com/
+  https://loginbxzl.leiting.com/
+  https://logincave.leiting.com/
+  https://logincsj.leiting.com/
+  https://logindoll.leiting.com/
+  https://logindungeon3.leiting.com/
+  https://loginelona.leiting.com/
+  https://loginem.leiting.com/
+  https://loginfog.leiting.com/
+  https://loginfshxsj.leiting.com/
+  https://logingb.leiting.com/
+  https://loginhhrj2.leiting.com/
+  https://loginhlca.leiting.com/
+  https://loginjt.leiting.com/
+  https://loginjx.leiting.com/
+  https://loginlx.leiting.com/
+  https://loginmole.leiting.com/
+  https://loginms.leiting.com/
+  https://loginmw.leiting.com/
+  https://loginmyzr.leiting.com/
+  https://loginqipa.leiting.com/
+  https://loginryzhg.leiting.com/
+  https://loginsgbz.leiting.com/
+  https://loginshuangjing.leiting.com/
+  https://loginslcb.leiting.com/
+  https://loginstararc.leiting.com/
+  https://logintonghua.leiting.com/
+  https://loginwdios.leiting.com/
+  https://loginwf.leiting.com/
+  https://loginwinter.leiting.com/
+  https://loginwow.leiting.com/
+  https://loginwxs.leiting.com/
+  https://loginxian.leiting.com/
+  https://loginxswc.leiting.com/
+  https://logmonitor.leiting.com/api/
+  https://logmonitor.leiting.com/api/heartbeat!report.action
+  https://logmonitor.leiting.com/api/sdk_log!addActivateLog.action
+  https://logmonitor.leiting.com/api/sdk_log!addRegisterLog.action
+  https://logmonitor.leiting.com/api/sdk_log!addScreenLog.action
+  https://ltcapi.leiting.com/api/micro/login/enter_info
+  https://ltcapi.leiting.com/api/micro/micro_red/enter_position
+  https://ltpay.leiting.com/
+  https://ltvipapi.leiting.com/
+  https://ltvipapiwd.leiting.com/api/auth_login/check_qualify
+  https://member.leiting.com/
+  https://member.leiting.com/account_destroy
+  https://myip.roguelike.com/myip
+  https://myip.roguelike.com/myip?project=gameCode
+  https://ossskyeye.leiting.com/
+  https://ossskyeye.leiting.com/protocols/leiting/sensitive/part/%@-text_version.txt
+  https://ossskyeye.leiting.com/protocols/leiting/sensitive/part/%@_version.txt
+  https://ossskyeye.leiting.com/protocols/leiting/third/%@/annex.html
+  https://pay5th.leiting.com/
+  https://payaobi.leiting.com/
+  https://paybxzl.leiting.com/
+  https://paycave.leiting.com/
+  https://paycsj.leiting.com/
+  https://paydoll.leiting.com/
+  https://paydungeon3.leiting.com/
+  https://payelona.leiting.com/
+  https://payem.leiting.com/
+  https://payfog.leiting.com/
+  https://payfshxsj.leiting.com/
+  https://paygb.leiting.com/
+  https://payhhrj2.leiting.com/
+  https://payhlca.leiting.com/
+  https://payjt.leiting.com/
+  https://payjx.leiting.com/
+  https://paylx.leiting.com/
+  https://paymole.leiting.com/
+  https://payms.leiting.com/
+  https://paymw.leiting.com/
+  https://paymyzr.leiting.com/
+  https://payqipa.leiting.com/
+  https://payryzhg.leiting.com/
+  https://paysgbz.leiting.com/
+  https://payshuangjing.leiting.com/
+  https://payslcb.leiting.com/
+  https://paystararc.leiting.com/
+  https://paytonghua.leiting.com/
+  https://paywdios.leiting.com/
+  https://paywf.leiting.com/
+  https://paywinter.leiting.com/
+  https://paywow.leiting.com/
+  https://paywxs.leiting.com/
+  https://payxian.leiting.com/
+  https://payxswc.leiting.com/
+  https://pv.sohu.com/cityjson?ie=utf-8
+  https://sdklog.leiting.com/
+  https://sdklog.leiting.com/api/device/report
+  https://sdklog.leiting.com/api/iplog/report
+  https://sdklog.leiting.com/api/sdklog/report
+  https://skyeye.leiting.com
+  https://skyeye.leiting.com/
+  https://static.leiting.com/SDKCaptcha/AliCaptcha.html
+  https://static.leiting.com/area/config.json
+  https://testloginbeta.leiting.com/
+  https://testltpayk8s1.leiting.com/
+  https://testltvipapi.leiting.com/
+  https://testmemberbeta.leiting.com/
+  https://testpaybeta.leiting.com/
+  https://testpushbeta.leiting.com/user/bind_cid
+  https://testsafebeta.leiting.com/
+  https://warning.leiting.com/game_docking_new/savelog
+  https://webproxy.leiting.com/
+  https://webproxy.leiting.com/crm/vip/is_vip
+
+=== ADDED dotted non-pinball (27)
+  + SharedObject.Flush.Success
+  + cn.account
+  + cn.admission
+  + cn.asset
+  + cn.boss
+  + cn.carry
+  + cn.content
+  + cn.loading
+  + cn.mod
+  + cn.profile
+  + cn.release
+  + cn.rules
+  + cn.shop
+  + cn.storage
+  + cn.town
+  + cn.ui.AbyssRecordDetails
+  + haxe.crypto.Sha1
+  + haxe.crypto.Sha256
+  + listPageEpinball.context.localStore._AccountLocalStore.AccountLocalStore_Impl_
+  + starling.core.Starling
+  + starling.display.Canvas
+  + starling.display.Quad
+  + starling.display.Sprite
+  + starling.geom.Polygon
+  + starling.textures.RenderTexture
+  + starling.textures.TextureAtlas
+  + yieldNowEpinball.loading.battle._BattleStartProductionViewService.ColorChangerGpinball.loading.battle._BattleStartProductionViewService.RestoreContext
+
+=== REMOVED dotted non-pinball (0)

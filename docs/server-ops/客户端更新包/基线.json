@@ -1,0 +1,124 @@
+{
+  "note": "Baseline of the two known builds. Compare a repacked IPA against the 'new' numbers.",
+  "builds": {
+    "old": {
+      "label": "1.8.4 (leiting)",
+      "binarySize": 108757200,
+      "binaryMd5": "cdeeaf8397c15142fc06a0721c6c4e86",
+      "ncmds": 67,
+      "segments": 4,
+      "abcHeadersInConst": true
+    },
+    "new": {
+      "label": "1101 (kulo/private)",
+      "binarySize": 280558224,
+      "binaryMd5": "a0abaf0d8c5f1f775553260197eef06c",
+      "ipaSize": 185734455,
+      "ipaMd5": "89046644179d7ae8b123905e79494af1",
+      "ncmds": 82,
+      "segments": 19
+    }
+  },
+  "injectedSegments": [
+    [
+      "__LENS",
+      "0x106524000",
+      9158656
+    ],
+    [
+      "__ABYAUTO",
+      "0x106de0000",
+      5701632
+    ],
+    [
+      "__CNUPDATE",
+      "0x107350000",
+      5849088
+    ],
+    [
+      "__CNACCT",
+      "0x1078e4000",
+      2834432
+    ],
+    [
+      "__HUDSTATE",
+      "0x107b98000",
+      16384
+    ],
+    [
+      "__CNCACHE",
+      "0x107b9c000",
+      5750784
+    ],
+    [
+      "__CNCTAB",
+      "0x108118000",
+      2834432
+    ],
+    [
+      "__CNRECORD",
+      "0x1083cc000",
+      5734400
+    ],
+    [
+      "__CNRCTAB",
+      "0x108944000",
+      2834432
+    ],
+    [
+      "__CNSHOP",
+      "0x108bf8000",
+      5734400
+    ],
+    [
+      "__CNSHTAB",
+      "0x109170000",
+      2834432
+    ],
+    [
+      "__CNADMIT",
+      "0x109424000",
+      5816320
+    ],
+    [
+      "__CNADTAB",
+      "0x1099b0000",
+      5701632
+    ],
+    [
+      "__CNRECIO",
+      "0x109f20000",
+      57049088
+    ],
+    [
+      "__EQFIX",
+      "0x10d9d8000",
+      49561600
+    ]
+  ],
+  "vaDeltas": {
+    "__TEXT/__DATA": "0x100000000",
+    "injected": "0x100070000",
+    "__EQFIX/__LINKEDIT": "0x1004c0000"
+  },
+  "signature": {
+    "codeLimit": 106045280,
+    "identifier": "com.leiting.wf",
+    "teamID": "RUH384Q4E8",
+    "hashType": "sha1",
+    "pageSize": 4096,
+    "nCodeSlots": 25890,
+    "superblobs": 6
+  },
+  "strings": {
+    "privateIp": "124.222.203.221",
+    "privateIpTotal": 490,
+    "privateIpWithScheme": 113,
+    "legacyHostResidual": "worldflipper.leiting.com (24x, weibo referer param only)"
+  },
+  "package": {
+    "entries": 3568,
+    "changedFilesOldToNew": 9,
+    "assetsUnchangedMd5": "406fcc687e7aad3c9c2ff351d3977fa6"
+  }
+}
