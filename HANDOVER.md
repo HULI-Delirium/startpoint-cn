@@ -43,14 +43,17 @@ git submodule update --init --recursive
 
 ## 四、**没有**进仓库的本地内容（有意为之）
 
+本仓库是**内容快照**（新建历史，不含旧仓库 1.9k 次提交；旧历史仍在 `kuronzzhan-droid/startpoint-cn`）。
+
 | 路径 | 原因 |
 |---|---|
 | `.env` | 含管理员密码等口令，公开仓库不能带 |
-| `.cdn/`（≈11 GB）、`assets/*.backup.json` 等大备份 | 体积过大，且可从官方 CDN 重建 |
+| `.cdn/`（≈11 GB） | 官方 CDN 镜像与解包产物，体积过大，可从官方 CDN 重建 |
+| `assets/asset-patch/` 下 **>5 MB 的 51 个补丁 zip**（合计约 820 MB） | 传输受限；这些都是历史官方/整合补丁包，旧仓库 [Releases](https://github.com/kuronzzhan-droid/startpoint-cn/releases) 已有。**你自己构建的小边（深渊重逢全部 4 MB 以内的包）都已入库** |
 | `.database/`、`.logs/`、`.migration-backups/` | 玩家数据与运行日志，含个人信息 |
 | `docs/cn-traffic/` | 抓包记录，可能含真实 token / PII |
 | `out/`、`node_modules/`、`web/dist/` | 构建产物，按需生成 |
-| `assets/gacha_odds/`、`tmp/` | 临时产物 |
+| `assets/gacha_odds/`、`tmp/`、`assets/*.json.bak-*`（部分） | 临时产物 |
 
 这些内容仍保留在原开发机上；接手方如需其中某项，请向原维护者索取。
 
