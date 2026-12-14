@@ -4,12 +4,17 @@
 
 **当前状态:补丁链与资源表同步到测试服 1.4.351(2026-11-01),补丁链尾 1.4.351,客户端 APK v34。已合并 kulo main `224aa2a6`。**
 
+> **接手请从这两份开始**：[`HANDOVER.md`](HANDOVER.md)（仓库组成、从零拉起、未入库清单）→ [`docs/HANDOVER-PLAYBOOK.md`](docs/HANDOVER-PLAYBOOK.md)（作业方法论：分四层看问题、怎么发补丁边、怎么传服务器、怎么验收、12 条真实事故）。只想动手的读 [`docs/server-ops/开工必读.md`](docs/server-ops/开工必读.md)。
+>
+> 注：上文「1.4.351 / v34」是 2026-11-01 的历史快照；仓库内 `assets/asset-patch/manifest.json` 现为链尾 1.4.357，测试服实际链尾更高（不在仓库里）。差异见 [`docs/mod/测试服与正式服差异.md`](docs/mod/测试服与正式服差异.md)。
+
 **灰拉取正式服内容请看 [docs/mod/灰拉取说明.md](docs/mod/灰拉取说明.md);测试服专用设置见 [docs/mod/测试服专用设置.md](docs/mod/测试服专用设置.md)。** 上游项目原 README 见 [docs/UPSTREAM-README.md](docs/UPSTREAM-README.md)。
 
 ## 内容导航
 
 | 想找什么 | 在哪里 |
 |---|---|
+| **接手 / 开发方法论 / 排障 / 发边** | [`docs/HANDOVER-PLAYBOOK.md`](docs/HANDOVER-PLAYBOOK.md)、[`HANDOVER.md`](HANDOVER.md)、[`docs/server-ops/开工必读.md`](docs/server-ops/开工必读.md) |
 | 服务端源码(测试服现状) | [`src/`](src)、[`tests/`](tests);kulo main `224aa2a6` + 我方改动(分类补丁见 [docs/mod/kulo-patches/](docs/mod/kulo-patches)) |
 | 服务端资源表 | [`assets/`](assets)(含碧 169978、凉月、超限表 `character_overlimit.json` 等) |
 | 客户端补丁链清单 | [`assets/asset-patch/manifest.json`](assets/asset-patch/manifest.json),链尾 1.4.351 |
